@@ -1,0 +1,13 @@
+target/
+data/
+*.jar
+*.war
+*.log
+*.class
+*.iml
+.idea/
+.vscode/
+.env
+__pycache__/
+.DS_Store
+Thumbs.db
