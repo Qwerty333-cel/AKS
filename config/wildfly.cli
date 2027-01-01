@@ -1,0 +1,7 @@
+batch
+/socket-binding-group=standard-sockets/socket-binding=campus-messaging:add(port=61616, fixed-port=true, interface=public)
+/subsystem=messaging-activemq/server=default/remote-acceptor=campus:add(socket-binding=campus-messaging)
+/subsystem=messaging-activemq/server=default/jms-queue=campus.audit:add(entries=["java:/jms/queue/campus.audit"])
+/subsystem=messaging-activemq/server=default/jms-queue=campus.mail:add(entries=["java:/jms/queue/campus.mail"])
+run-batch
+reload

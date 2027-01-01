@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 160">
+<defs>
+ <g id="tree">
+  <path d="M0 0Q-31-2-21-36Q-19-64 0-69Q20-67 23-35Q32-7 0 0" fill="currentColor"/>
+  <path d="M0 21v-68m0 29 11-14m-11 5-9-10" fill="none" stroke="#21675d" stroke-width="2"/>
+ </g>
+ <g id="window">
+  <path d="M0 20V6a6 6 0 0 1 12 0v14Z" fill="#478f88"/>
+  <path d="M6 0v20m-6-13h12" stroke="#dcf1df" stroke-width="1.2"/>
+  <path d="M-2 20h16" stroke="#91c9af" stroke-width="2"/>
+ </g>
+ <g id="side">
+  <path d="M0 0h95v70H0z" fill="#aedbc5"/>
+  <path d="M0 0h82v70H0z" fill="#e5f4df"/>
+  <path d="M-5 1 3-12h91l5 13Z" fill="#49998a"/>
+  <path d="M-3 2h101M0 36h95" stroke="#90c7ae" stroke-width="3"/>
+  <use xlink:href="#window" x="7" y="9"/><use xlink:href="#window" x="26" y="9"/><use xlink:href="#window" x="45" y="9"/><use xlink:href="#window" x="64" y="9"/>
+  <use xlink:href="#window" x="7" y="42"/><use xlink:href="#window" x="26" y="42"/><use xlink:href="#window" x="45" y="42"/><use xlink:href="#window" x="64" y="42"/>
+ </g>
+ <g id="pillar" fill="#fafbe6"><rect width="10" height="57"/><path d="M-3 0h16v4H-3zm0 53h16v5H-3z"/><path stroke="#add6b7" stroke-width="2" d="M8 4v49"/></g>
+</defs>
+<circle cx="303" cy="98" r="91" fill="#f8f4cb"/>
+<path fill="#bfe7d7" d="M0 160Q17 115 59 118Q57 79 108 89Q122 46 170 76L345 75Q387 49 411 70Q435 30 480 51V160"/>
+<path fill="#f9ffef" d="M87 53q2-10 16-9q10-23 27-2q14-2 18 11ZM372 40q3-7 15-7q9-17 24 0q12-3 16 7Z"/>
+<path d="M157 30q7-1 11 5q4-7 10-7m-37-8q6 0 8 5q5-6 9-5M328 25q5-1 8 4q2-5 10-6" fill="none" stroke="#509887" stroke-width="1.8" stroke-linecap="round"/>
+<use xlink:href="#tree" transform="translate(445 136) scale(1.35)" color="#7bc6a8"/>
+<use xlink:href="#tree" transform="translate(108 139) scale(.94)" color="#7bc6a8"/>
+<use xlink:href="#side" x="127" y="80"/><use xlink:href="#side" x="312" y="80"/>
+<path stroke="#277267" stroke-width="2" d="M267 42V7"/><path fill="#269375" d="M267 8q12 5 23 0v13q-10 5-23 0Z"/>
+<path d="M210 75h114v75H210z" fill="#a0d4bc"/>
+<path d="M212 76h110v14H212z" fill="#599f8c"/>
+<path d="M250 146v-27a17 17 0 1 1 34 0v27" fill="#317870"/><path d="M267 103v40m-17-24h34" stroke="#a0d4bc" stroke-width="2"/>
+<use xlink:href="#pillar" x="215" y="86"/><use xlink:href="#pillar" x="233" y="86"/><use xlink:href="#pillar" x="291" y="86"/><use xlink:href="#pillar" x="309" y="86"/>
+<path d="M201 73 267 33 333 73V80H201Z" fill="#fffce7"/><path d="M199 73 267 32 335 73" fill="none" stroke="#27796d" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="267" cy="60" r="12" stroke="#519d83" stroke-width="3" fill="#fff"/><path d="M267 52v8l6 3" fill="none" stroke="#27796d" stroke-width="2"/>
+<path d="M208 144h118m-124 6h130m-136 6h142" stroke="#6baa92" stroke-width="5"/>
+<use xlink:href="#tree" transform="translate(393 138) scale(1.03)" color="#5bb999"/>
+<use xlink:href="#tree" transform="translate(145 142) scale(.76)" color="#5bb999"/>
+<use xlink:href="#tree" transform="translate(71 145) scale(.53)" color="#8bd4b7"/>
+<path fill="#3d9986" d="M22 160q11-20 35-12q17-17 38-7q13-28 43-3q19-20 35 5q21 0 21 17M339 160q0-21 26-15q15-27 44-6q9-30 40-16q11-18 31-17v54"/>
+<path fill="#27796d" d="M370 160q10-17 30-11q17-24 44-6q17-12 36-7v24M59 160q14-13 31-8q16-14 34-1q30-6 34 9"/>
+</svg>

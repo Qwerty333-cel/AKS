@@ -1,0 +1,16 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent><groupId>ru.campus</groupId><artifactId>campus</artifactId><version>1.0</version></parent>
+  <artifactId>jakarta</artifactId>
+  <packaging>war</packaging>
+  <dependencies>
+    <dependency><groupId>ru.campus</groupId><artifactId>core</artifactId><version>1.0</version></dependency>
+    <dependency><groupId>jakarta.platform</groupId><artifactId>jakarta.jakartaee-api</artifactId><version>10.0.0</version><scope>provided</scope></dependency>
+  </dependencies>
+  <build>
+    <finalName>campus-ee</finalName>
+    <plugins><plugin><artifactId>maven-war-plugin</artifactId>
+      <configuration><webResources><resource><directory>../core/src/main/resources/static</directory></resource></webResources></configuration>
+    </plugin></plugins>
+  </build>
+</project>
